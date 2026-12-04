@@ -1,0 +1,115 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6fc;
+  color: #101b3c;
+}
+
+.application-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.application-card {
+  width: 100%;
+  max-width: 650px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(16, 27, 60, 0.08);
+}
+
+.application-card h1 {
+  font-size: 30px;
+  margin-bottom: 12px;
+  color:darkblue;
+  font-weight:600;
+}
+.application-card h2 {
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+.application-card p {
+  color: #68738b;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+.application-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.application-card label {
+  font-weight: 600;
+  margin-top: 12px;
+}
+
+.application-card input,
+.application-card textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #d5dbea;
+  border-radius: 10px;
+  font-size: 15px;
+  font-family: inherit;
+  background: #fff;
+}
+
+.application-card textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.application-card input:focus,
+.application-card textarea:focus {
+  outline: 2px solid #2563eb;
+  border-color: #2563eb;
+}
+
+.application-card button {
+  margin-top: 18px;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background: #102b72;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.application-card button:hover {
+  background: #2455c5;
+}
+
+.application-card p.success-message {
+  color: green;
+  font-weight: 600;
+}
+
+.application-card p.error-message {
+  color: red;
+  font-weight: 600;
+}
+
+
+@media (max-width: 600px) {
+  .application-card {
+    padding: 24px 18px;
+  }
+
+  .application-card h1 {
+    font-size: 24px;
+  }
+}
