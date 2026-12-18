@@ -6,6 +6,9 @@ interface PaginationProps {
 function Pagination({ currentPage, totalPages, setCurrentPage }: PaginationProps){
     return (
   <div className="pagination">
+    <button onClick={() => setCurrentPage(1)}>
+  First
+</button>
   <button  onClick={() => setCurrentPage(currentPage - 1)} disabled={currentPage === 1}>
   Previous
 </button>

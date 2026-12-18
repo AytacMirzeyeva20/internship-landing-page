@@ -1,32 +1,88 @@
-# React + TypeScript + Vite
+ Dashboard & Application Management
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A React-based dashboard application for managing job applications with search, status filtering, pagination, URL-based state management, and an interactive application form.
 
-Currently, two official plugins are available:
+ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+ Dashboard
+- View and manage applications.
+- Search applications by applicant name.
+- Filter applications by status:
+  - All
+  - Pending
+  - Approved
+  - Rejected
+- Navigate through applications using pagination.
+- Automatically reset pagination when filters change.
 
-## React Compiler
+ URL State Management
+- Store filter and pagination states in URL query parameters.
+- Preserve selected filters after page refresh.
+- Support browser Back and Forward navigation.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+ Application Form
+- Controlled form inputs using React state.
+- Track form changes (dirty state).
+- Display submitting state.
+- Show success feedback after submission.
+- Clear form fields after successful submission.
+- Preserve form data when dashboard filters change.
 
-## Expanding the Oxlint configuration
+ Technologies Used
+- React
+- TypeScript
+- Vite
+- React Router DOM
+- CSS
+- Vitest
+- React Testing Library
+- Testing Library User Event
+- jsdom
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+ Project Structure
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+src/
+├── components/
+│   ├── ApplicationForm.tsx
+│   ├── ApplicationForm.css
+│   ├── ApplicationForm.test.tsx
+│   ├── SearchBar.tsx
+│   ├── SearchBar.test.tsx
+│   ├── StatusFilter.tsx
+│   ├── StatusFilter.test.tsx
+│   ├── Pagination.tsx
+│   └── Pagination.test.tsx
+├── data/
+│   └── applications.ts
+├── types/
+│   └── Application.ts
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+
+Start the development server:
+npm run dev
+
+Testing
+npm run test
+
+Run the production build:
+npm run build
+
+
+Test Coverage
+
+The project includes component tests for:
+
+| Component | Tested functionality |
+|---|---|
+| SearchBar | Rendering and search input changes |
+| StatusFilter | Rendering options and status changes |
+| Pagination | Rendering, page navigation, disabled states |
+| ApplicationForm | Rendering, input changes, submitting, success, form reset |
+
+**Current component test count: 12 tests.**
+
+ Project Goals
+
+This project demonstrates practical experience with React state management, controlled components, URL synchronization, reusable UI components, form handling, and component testing.
+
+
